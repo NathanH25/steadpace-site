@@ -9,3 +9,4 @@ a { color: var(--accent); }
 .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px 20px; margin: 16px 0; }
 li { margin: 4px 0; }
 nav { font-size: 14px; margin-bottom: 24px; } nav a { margin-right: 14px; }
+[hidden] { display: none !important; }
