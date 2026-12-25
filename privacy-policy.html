@@ -11,7 +11,7 @@
 <main>
 <nav><a href="./">SteadPace</a><a href="privacy-policy.html">Privacy</a><a href="terms.html">Terms</a><a href="delete-account.html">Delete account</a></nav>
   <h1>SteadPace Privacy Policy</h1>
-  <p class="muted">Effective: December 6, 2026 · App: SteadPace (com.steadpace.app)</p>
+  <p class="muted">Effective: December 24, 2026 · App: SteadPace (com.steadpace.app)</p>
 
   <p>SteadPace is a personal planner for college students and anyone who shares a home: budget, classes, deadlines, work and pay, and shared household expenses. Your planner is stored on your phone. Two features are optional and use our server: <strong>school search</strong> and <strong>household sharing</strong>. This policy lists exactly what each one sends and keeps.</p>
   <p>SteadPace has no ads, no analytics and no third-party tracking SDKs. We never sell your data or share it for advertising.</p>
@@ -21,16 +21,19 @@
   <ul>
     <li>The first name you choose to enter (optional)</li>
     <li>Budget limits, transactions, recurring bills and paychecks, and notes</li>
-    <li>Whether you're a student and, if so, which school you picked and whether you live on campus, off campus or at home</li>
-    <li>Class schedule, reminders and calendar events, including events you import from a .ics file</li>
-    <li>Work shifts, hourly wage (optional), earnings totals, and whether you're paid hourly or salary</li>
-    <li>Names of roommates you add to the on-phone split tracker</li>
+    <li>Whether you're a student and, if so, which school you picked</li>
+    <li>Class schedule, reminders and calendar events, including events you import from a .ics file or a school calendar you subscribe to</li>
+    <li>Work shifts, jobs, hourly wages and tips (optional), earnings totals, and whether you're paid hourly or salary</li>
+    <li>Study tools, if you use them: courses, scores and GPA, flashcards, focus-timer minutes, and tasks made from syllabus text you paste (the text itself isn't kept)</li>
+    <li>Money plans, if you use them: savings goals, category limits, aid plans, and loan or debt balances</li>
     <li>Your age group: from the birth month and year question or, where your app store provides one, from the age range Google Play or the App Store shares with apps (kept only as an age group; see section 6)</li>
     <li>Theme, appearance and security preferences</li>
+    <li>The link of any school calendar you subscribe to (see below)</li>
   </ul>
+  <p><strong>School calendar subscription (optional):</strong> if you paste a calendar feed link from Canvas, Moodle, Blackboard, Brightspace, Google Classroom (through Google Calendar) or a similar school system, SteadPace downloads that calendar directly from the server that hosts it (your school's, or Google's for Google Classroom) when you open the app (at most about once an hour) and when you tap Refresh now. The calendar and the link stay encrypted on your phone with the rest of your planner; neither is ever sent to us. Because the link works like a password, the app shows only a shortened version of it. That server sees an ordinary request from your phone (such as its IP address and the time), as it would when you visit its website.</p>
 
   <h2>2. School search (optional)</h2>
-  <p>School search is part of the optional classmate directory (section 3), which is only for college students 18 and older who use household sharing. When you search for your school there, the letters you type are sent to our server, signed in with your anonymous household account, to search the public U.S. Department of Education list of colleges. Like any web request, our hosting provider sees your IP address and the time of the request (see section 4). Searching does not list you: your school is saved only if you turn on "Let classmates find me."</p>
+  <p>School search is part of the optional classmate directory (section 3), which is only for college students 18 and older who use household sharing, and of school staff verification for class groups (also section 3). When you search for your school there, the letters you type are sent to our server, signed in with your anonymous household account, to search the public U.S. Department of Education list of colleges. Like any web request, our hosting provider sees your IP address and the time of the request (see section 4). Searching does not list you: your school is saved only if you turn on "Let classmates find me."</p>
 
   <h2>3. Household sharing (optional)</h2>
   <p>Household sharing lets people who live together share expenses, lists and chat. To make that work, this data is stored on our server, hosted by Supabase in the United States:</p>
@@ -44,8 +47,19 @@
     <li><strong>Terms acceptance</strong>: which version of the <a href="terms.html">Terms of Use</a> you accepted and when.</li>
   </ul>
   <p><strong>Who can see it:</strong> only members of the same household, enforced by access rules on the server. Data is encrypted in transit (TLS) and at rest by our hosting provider. It is not end-to-end encrypted: the developer can technically access it, and only does so to operate the service, investigate reports, or when required by law.</p>
-  <p><strong>What never syncs:</strong> your personal budget, transactions, classes, reminders, calendar, shifts, wage and notes stay on your phone even when you use household sharing.</p>
+  <p><strong>What never syncs:</strong> your personal budget, transactions, money plans, classes, grades, flashcards, reminders, calendar, shifts, wage and notes stay on your phone even when you use household sharing.</p>
   <p><strong>House info is not a password vault:</strong> house info notes are visible to everyone in your household and are not end-to-end encrypted. Don't store bank, email or other account passwords there.</p>
+
+  <h3>School class groups (optional)</h3>
+  <p>A school's verified staff can create a group for a graduating class (for example "Class of 2028"). You can join only with a code your school gives you. Class groups use the same anonymous account as household sharing. If you join one, this is stored on our server:</p>
+  <ul>
+    <li><strong>Your membership</strong>: which class groups you joined and when, and whether you are 18 or older. That yes/no is the only age information we receive. The app sends it so that members aged 13 to 17 get the school's announcements but not the student chat.</li>
+    <li><strong>Class chat messages</strong> you post (members 18 and older), with the display name and emoji you had when you posted.</li>
+    <li><strong>Reports and blocks</strong>: reports work as described above for households. If you block a classmate, we store whom you blocked and the name they posted under, so their messages stay hidden from you; they aren't told, and you never see their account ID.</li>
+  </ul>
+  <p><strong>Who can see it:</strong> other members of the group see the messages you post and the name you posted them under. They don't see your account ID or a list of members. The school's verified staff for that group can read the group's chat, see its members' display names, delete messages, remove people, and see reports about classmates' messages in their group. Reports about the school's own announcements come only to us.</p>
+  <p><strong>School staff:</strong> to post announcements for a school, a staff member asks for access in the app and emails us from their official school address. We confirm with the school before approving and keep a short note of how we did. Announcements show the staff member's title (for example "Office of Student Life"), not their personal name.</p>
+  <p><strong>How long we keep it:</strong> class chat messages are deleted after 180 days and announcements after one year. A message you delete is blanked right away and removed within 7 days. Staff access requests are deleted after 30 days.</p>
 
   <h2>4. Server logs</h2>
   <p>Our hosting provider keeps standard request logs (such as IP address and time) for security and abuse prevention, for a short period set by the provider. We don't use them to track you or build a profile.</p>
@@ -55,7 +69,7 @@
     <li><strong>Encrypted at rest:</strong> SteadPace encrypts everything it saves with AES-256-GCM. The key is kept in your phone's secure hardware keystore, is never exported, and never leaves the device.</li>
     <li><strong>Not backed up off the device:</strong> SteadPace excludes its data from Android cloud backup and device-to-device transfer, and its key is not synced to iCloud.</li>
     <li><strong>Encrypted backups (optional):</strong> you can export a backup file locked with a passphrase you choose (PBKDF2 + AES-256-GCM). You decide where the file goes; we never receive it and cannot recover a forgotten passphrase.</li>
-    <li><strong>Timesheet exports (optional):</strong> you can export the shifts you logged as a spreadsheet (.csv) or printable page (.html). These files are created on your phone and are <em>not</em> encrypted, so anyone you send them to can read them. You decide where they go; we never receive them.</li>
+    <li><strong>Exports (optional):</strong> you can export the shifts you logged as a spreadsheet (.csv) or printable page (.html), and your transactions or shared bills as a spreadsheet. These files are created on your phone and are <em>not</em> encrypted, so anyone you send them to can read them. You decide where they go; we never receive them.</li>
     <li><strong>App lock and biometrics (optional):</strong> App lock asks your phone's screen lock (fingerprint, face or PIN) to open SteadPace. Your phone's operating system performs the check and tells the app only whether it passed. SteadPace never accesses, collects, captures, stores or shares fingerprints, face geometry or any other biometric identifier or biometric information, and neither do we.</li>
     <li><strong>Home-screen widget (Android, optional):</strong> if you add the widget, it shows the amount left in your budget and your next class or task. SteadPace saves only those few lines in the app's private storage. With App lock on, the widget shows "Locked" instead.</li>
     <li><strong>Private notifications:</strong> on Android, reminder text is hidden on a secure lock screen.</li>
@@ -63,11 +77,11 @@
   </ul>
 
   <h2>6. Children and teens</h2>
-  <p>SteadPace is meant for college students and adults sharing a home and is not directed at children under 13. Before any household-sharing account is created, the app asks everyone for their birth month and year. The answer is checked on the phone, kept there only as an age group, and never sent to us. Where Google Play or the App Store provides an age range for you (for example under Texas law, through Google Play Age Signals or Apple's Declared Age Range), the app uses that range instead of your answer. It is also reduced to an age group on the phone and never sent to us. If Google Play says it still needs to confirm your age, household sharing stays off until you do. People under 13 can use the planner on their phone but not household sharing or school search, so we don't collect personal information from them. People aged 13 to 17 need a parent or guardian to agree to the Terms, can join households only by invite code, and can't use the classmate directory. If you believe a child under 13 has given us personal information, contact us and we will delete it.</p>
+  <p>SteadPace is meant for college students and adults sharing a home and is not directed at children under 13. Before any household-sharing account is created, the app asks everyone for their birth month and year. The answer is checked on the phone and kept there only as an age group; your birth month and year are never sent to us. Where Google Play or the App Store provides an age range for you (for example under Texas law, through Google Play Age Signals or Apple's Declared Age Range), the app uses that range instead of your answer. It is also reduced to an age group on the phone. The only age information that ever leaves your phone is whether you are 18 or older, and only if you join a school class group (section 3). If Google Play says it still needs to confirm your age, household sharing stays off until you do. People under 13 can use the planner on their phone but not household sharing or school search, so we don't collect personal information from them. People aged 13 to 17 need a parent or guardian to agree to the Terms, can join households only by invite code, can't use the classmate directory, and in school class groups see the school's announcements but not the student chat. If you believe a child under 13 has given us personal information, contact us and we will delete it.</p>
 
   <h2>7. Permissions</h2>
   <ul>
-    <li><strong>Internet:</strong> used only for school search and household sharing. The planner works offline.</li>
+    <li><strong>Internet:</strong> used only for school search, household sharing, school class groups and, if you subscribe to a school calendar, downloading that calendar from your school's (or Google's) server. The planner works offline.</li>
     <li><strong>Notifications:</strong> alerts before deadlines and bills you create. Scheduled on your device; no push server is involved.</li>
     <li><strong>Alarms &amp; reminders (Android, optional):</strong> exact-minute reminders, only if you turn on "Precise reminder timing."</li>
     <li><strong>Biometrics (optional):</strong> only if you turn on App lock; handled entirely by your phone's operating system (see section 5).</li>
@@ -77,18 +91,20 @@
 
   <h2>8. Deleting your data</h2>
   <ul>
-    <li><strong>Household account:</strong> open SteadPace → <em>Household</em> → <em>People</em> → <strong>Delete household account</strong> (see our <a href="delete-account.html">account deletion page</a>). This immediately and permanently deletes your account, display name, memberships, directory listing, roommate requests, chat messages, people you blocked, and house info notes you wrote. Expenses you paid, unpaid shares you still owed, and grocery, chore and meal items you added stay in your former household's shared history, labeled "Former member", so the people who remain can still see and settle what's owed. Those records are no longer linked to you or to any account. You can also email us to request deletion.</li>
+    <li><strong>Household account:</strong> open SteadPace → <em>Household</em> → <em>People</em> → <strong>Delete household account</strong> (see our <a href="delete-account.html">account deletion page</a>). This immediately deletes from our live server your account, display name, memberships (households and class groups), directory listing, roommate requests, chat messages (household and class chat), people you blocked, staff access requests, and house info notes you wrote. Announcements you posted as school staff stay with your school's class group under your staff title and are no longer linked to any account. Expenses you paid, unpaid shares you still owed, and grocery, chore and meal items you added stay in your former household's shared history, labeled "Former member", so the people who remain can still see and settle what's owed. Those records are no longer linked to you or to any account. You can also email us to request deletion.</li>
     <li><strong>Leaving a household</strong> removes your access to it; open balances stay in its history as "Former member". A household with no members left is deleted with all of its data.</li>
+    <li><strong>Leaving a class group</strong> removes your access to it. Messages you posted stay until you delete them, they reach the 180-day limit, or you delete your account.</li>
     <li><strong>Directory listing:</strong> <em>Household</em> → <em>People</em> → <em>Find classmates</em> → <em>Settings</em> → <strong>Remove me from the directory</strong>. Turning off <em>Settings</em> (gear icon on Today) → <strong>I'm a student</strong> also removes your listing.</li>
     <li><strong>On-device data:</strong> <em>Settings</em> (gear icon on Today) → <em>Your data</em> → <strong>Erase everything</strong> deletes your data and replaces the encryption key. Uninstalling also removes it.</li>
     <li>Report copies are kept up to 90 days for safety review, then deleted.</li>
+    <li><strong>Server backups:</strong> to recover from a failure, we may keep encrypted backup copies of our server data (never your on-device planner) for up to 30 days, stored with GitHub. Data you delete can remain in those backups until they expire.</li>
   </ul>
 
   <h2>9. Your choices and rights</h2>
   <p>You can see and correct your shared data in the app, remove yourself from the directory, leave a household, or delete your account at any time. To ask for a copy of the data we hold about your account, or for help with any request, email us; we answer within 45 days. Depending on where you live, you may have additional rights under state privacy laws, and we will honor them.</p>
 
   <h2>10. Messages and safety</h2>
-  <p>Text you post for your household (messages, names, expense titles, notes) is automatically checked against a list of objectionable terms before it is saved; this check runs on our server and nothing is shared with third parties. You can report any household message and block any member. We review reports within 24 hours and may remove content or accounts that violate our rules (harassment, threats, hate, sexual content, spam). Contact us at the address below to report urgent issues.</p>
+  <p>Text you post for your household or a class group (messages, names, expense titles, notes, announcements) is automatically checked against a list of objectionable terms before it is saved; this check runs on our server and nothing is shared with third parties. You can report any household or class group message and block any household member or classmate (school staff can't be blocked; report their messages instead). In class groups, the school's verified staff can also remove messages and people. We review reports within 24 hours and may remove content or accounts that violate our rules (harassment, threats, hate, sexual content, spam, pretending to be school staff). Contact us at the address below to report urgent issues.</p>
 
   <h2>11. Changes</h2>
   <p>If this policy changes, we will update this page and the effective date above, and tell you in the app before any new kind of data leaves your phone.</p>
